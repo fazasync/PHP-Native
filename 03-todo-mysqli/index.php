@@ -138,7 +138,7 @@ $error = flash_get('error');
     <main class="auth-shell">
         <section class="auth-brand">
             <p class="eyebrow">Ruang kerja pribadi</p>
-            <h1 class="brand-title"><span class="brand-mark">▣</span> <?= e(APP_NAME) ?></h1>
+            <h1 class="brand-title"><span class="brand-mark">â–£</span> <?= e(APP_NAME) ?></h1>
             <p class="brand-lead">Catat, atur, selesaikan. Satu papan yang tenang untuk pekerjaan yang benar-benar penting.</p>
             <div class="brand-points">
                 <div class="point"><span class="point-dot"></span><div><strong>Fokus harian</strong><p>Filter cepat untuk tugas aktif dan selesai.</p></div></div>
@@ -210,7 +210,7 @@ $error = flash_get('error');
                     <p class="auth-switch">Sudah punya akun? <a href="index.php?page=login">Masuk</a></p>
                 <?php endif; ?>
             </div>
-            <footer class="auth-footer">© 2026 Muhammad Faza Husnan - <a href="https://github.com/fazasync" target="_blank" rel="noopener noreferrer">https://github.com/fazasync</a></footer>
+            <footer class="auth-footer">Â© 2026 Muhammad Faza Husnan - <a href="https://github.com/fazasync" target="_blank" rel="noopener noreferrer">https://github.com/fazasync</a></footer>
         </section>
     </main>
 
@@ -228,7 +228,7 @@ $error = flash_get('error');
         <aside class="sidebar">
             <div class="sidebar-top">
                 <div class="brand-compact">
-                    <span class="brand-mark">▣</span>
+                    <span class="brand-mark">â–£</span>
                     <div>
                         <p class="brand-name"><?= e(APP_NAME) ?></p>
                         <p class="brand-sub">papan kerja harian</p>
@@ -381,7 +381,7 @@ $error = flash_get('error');
 
                     <?php if (!$todos): ?>
                         <div class="empty-state">
-                            <div class="empty-icon">☑</div>
+                            <div class="empty-icon">â˜‘</div>
                             <p class="empty-title">Belum ada tugas di sini</p>
                             <p class="muted">
                                 <?= $filter === 'all' ? 'Tulis satu tugas kecil untuk mulai bergerak.' : 'Coba ganti filter atau tambah tugas baru.' ?>
@@ -402,7 +402,7 @@ $error = flash_get('error');
                                             <input type="hidden" name="id" value="<?= (int) $todo['id'] ?>">
                                             <input type="hidden" name="filter" value="<?= e($filter) ?>">
                                             <button type="submit" class="check-btn <?= $done ? 'checked' : '' ?>" title="<?= $done ? 'Tandai belum selesai' : 'Tandai selesai' ?>" aria-label="<?= $done ? 'Tandai belum selesai' : 'Tandai selesai' ?>">
-                                                <span class="check-mark" aria-hidden="true"><?= $done ? '✓' : '' ?></span>
+                                                <span class="check-mark" aria-hidden="true"><?= $done ? 'âœ“' : '' ?></span>
                                             </button>
                                         </form>
                                         <div class="todo-body">
@@ -436,7 +436,7 @@ $error = flash_get('error');
                 </div>
             </section>
 
-            <footer class="app-footer">© 2026 Muhammad Faza Husnan - <a href="https://github.com/fazasync" target="_blank" rel="noopener noreferrer">https://github.com/fazasync</a></footer>
+            <footer class="app-footer">Â© 2026 Muhammad Faza Husnan - <a href="https://github.com/fazasync" target="_blank" rel="noopener noreferrer">https://github.com/fazasync</a></footer>
         </main>
     </div>
 
@@ -449,11 +449,13 @@ $error = flash_get('error');
                     <h2>Konfirmasi logout</h2>
                     <p class="muted">Gunakan tombol di bawah agar logout melewati proteksi CSRF.</p>
                 </div>
-                <form method="post">
+                <form method="post" class="form-stack">
                     <?= csrf_field() ?>
                     <input type="hidden" name="action" value="logout">
-                    <button type="submit" class="btn btn-primary">Logout</button>
-                    <a class="btn btn-ghost" href="index.php?page=dashboard">Kembali</a>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Logout</button>
+                        <a class="btn btn-ghost" href="index.php?page=dashboard">Kembali</a>
+                    </div>
                 </form>
             </div>
         </section>
@@ -470,7 +472,7 @@ $error = flash_get('error');
                 </div>
                 <a class="btn btn-primary" href="index.php">Kembali ke beranda</a>
             </div>
-            <footer class="auth-footer">© 2026 Muhammad Faza Husnan - <a href="https://github.com/fazasync" target="_blank" rel="noopener noreferrer">https://github.com/fazasync</a></footer>
+            <footer class="auth-footer">Â© 2026 Muhammad Faza Husnan - <a href="https://github.com/fazasync" target="_blank" rel="noopener noreferrer">https://github.com/fazasync</a></footer>
         </section>
     </main>
 <?php endif; ?>
@@ -483,6 +485,7 @@ $error = flash_get('error');
 if (!is_post()) {
     old_clear();
 }
+
 
 
 
