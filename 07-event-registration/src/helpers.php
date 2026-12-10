@@ -79,6 +79,12 @@ function jam_indonesia(string $datetime): string
     return date('H:i', strtotime($datetime) ?: time()) . ' WIB';
 }
 
+function bulan_singkat_id(string $datetime): string
+{
+    $months = [1 => 'Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+    return $months[(int) date('n', strtotime($datetime) ?: time())] ?? '';
+}
+
 /** Cegah CSV formula injection saat file dibuka di Excel. */
 function csv_cell(string $value): string
 {

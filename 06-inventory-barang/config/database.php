@@ -10,7 +10,14 @@ const DB_USER = 'root';
 const DB_PASS = '';
 const DB_NAME = 'inventory_db';
 
-mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+if (!extension_loaded('mysqli')) {
+    http_response_code(500);
+    exit('Ekstensi PHP <code>mysqli</code> belum aktif. Aktifkan di php.ini.');
+}
+
+if (function_exists('mysqli_report')) {
+    mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+}
 
 try {
     $db = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);

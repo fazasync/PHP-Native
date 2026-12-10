@@ -212,7 +212,7 @@ if ($page === 'dashboard') {
     $stats['low'] = (int) $row['low'];
     $stats['today'] = (int) $db->query('SELECT COUNT(*) FROM stock_movements WHERE DATE(created_at) = CURDATE()')->fetch_row()[0];
 
-    $lowStock = $db->query('SELECT * FROM items WHERE stok <= stok_minimum ORDER BY (stok - stok_minimum) ASC, kode ASC')->fetch_all(MYSQLI_ASSOC);
+    $lowStock = $db->query('SELECT * FROM items WHERE stok <= stok_minimum ORDER BY (CAST(stok AS SIGNED) - CAST(stok_minimum AS SIGNED)) ASC, kode ASC')->fetch_all(MYSQLI_ASSOC);
     $recent = $db->query('SELECT m.*, i.kode, i.nama, i.satuan FROM stock_movements m
                           JOIN items i ON i.id = m.item_id
                           ORDER BY m.created_at DESC, m.id DESC LIMIT 8')->fetch_all(MYSQLI_ASSOC);
