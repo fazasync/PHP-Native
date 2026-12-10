@@ -4,6 +4,10 @@ Aplikasi polling sederhana dengan PHP 8 native + MySQLi (tanpa framework, tanpa 
 
 Gaya visual: **bold modern** — near-black, off-white, dan aksen **electric lime**, tipografi tebal ala poster, blok tajam.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - Daftar polling aktif di beranda.

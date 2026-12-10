@@ -2,6 +2,10 @@
 
 Website profil perusahaan untuk **Arunara Studio** (studio arsitektur & desain interior, fiksi) dengan formulir kontak publik yang menyimpan pesan ke database, plus **inbox admin** sederhana.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - Halaman publik: **Beranda**, **Layanan**, **Portofolio**, **Kontak**.

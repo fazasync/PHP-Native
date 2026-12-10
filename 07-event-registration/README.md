@@ -2,6 +2,10 @@
 
 Aplikasi pendaftaran event berbasis **PHP 8 native** (tanpa framework, tanpa Composer) dengan **MySQLi**. Nuansa visual festif namun profesional (deep violet/ink + aksen hangat), fokus pada alur daftar yang cepat dan tiket yang jelas.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 **Publik**

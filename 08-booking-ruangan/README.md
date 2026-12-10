@@ -2,6 +2,10 @@
 
 Aplikasi web peminjaman ruangan berbasis **PHP 8 native** (tanpa framework, tanpa Composer) dengan **MySQLi** + **MySQL**. Nuansa desain: *calm institutional* (blue-gray + aksen mint), layout lapang, nuansa papan jadwal, terpercaya.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - **Daftar ruangan** — kartu ruangan (kapasitas, lokasi, fasilitas) + ringkasan statistik.

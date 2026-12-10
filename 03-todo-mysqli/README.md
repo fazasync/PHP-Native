@@ -2,6 +2,10 @@
 
 Aplikasi **Todo List** sederhana dengan autentikasi, dibuat menggunakan **PHP 8 native** dan **MySQLi** (tanpa framework, tanpa Composer). Tampilan bernuansa minimal produktif (slate + aksen amber), padat namun tetap nyaman dibaca.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - **Autentikasi**: register, login, logout (session).

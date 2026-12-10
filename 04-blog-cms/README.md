@@ -2,6 +2,10 @@
 
 CMS blog kecil bergaya majalah/editorial. PHP 8 native + MySQLi, tanpa framework, tanpa Composer.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - Halaman publik: daftar tulisan terbit, pencarian judul/isi, halaman baca per slug.

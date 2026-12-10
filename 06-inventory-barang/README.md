@@ -4,6 +4,10 @@ Aplikasi inventaris stok barang berbasis **PHP 8 native + MySQLi** (tanpa framew
 
 Tampilan: admin industrial — palet cool gray dengan aksen safety orange, tabel terstruktur, badge status, tipografi utilitarian.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - CRUD master barang: kode, nama, satuan, stok minimum (kode unik).

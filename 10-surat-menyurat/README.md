@@ -2,6 +2,10 @@
 
 Aplikasi arsip surat masuk dan keluar berbasis PHP 8 native + MySQLi. Tanpa framework, tanpa Composer.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - Login admin (demo: `admin` / `admin123`).

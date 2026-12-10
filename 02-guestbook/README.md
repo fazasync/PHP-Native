@@ -2,6 +2,10 @@
 
 Buku tamu sederhana bergaya kertas hangat: tamu menulis nama, email (opsional), dan pesan singkat; pesan tampil terbaru di atas dengan pagination. Dibuat dengan PHP 8 native + MySQLi, tanpa framework dan tanpa Composer.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - Kirim entri baru: nama & pesan wajib, email opsional dan divalidasi.

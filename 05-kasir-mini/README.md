@@ -2,6 +2,10 @@
 
 Aplikasi kasir/point-of-sale sederhana berbasis **PHP 8 native** + **MySQLi** + **MySQL**. Tanpa framework, tanpa Composer. Fokus pada alur kasir yang cepat: pilih produk, hitung total, simpan transaksi, cetak struk.
 
+## Preview
+
+![Preview](screenshots/preview.jpg)
+
 ## Fitur
 
 - **Dashboard**: omzet & jumlah transaksi hari ini, produk terdaftar, peringatan stok kritis, 6 transaksi terakhir.
